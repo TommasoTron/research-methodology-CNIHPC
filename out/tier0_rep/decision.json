@@ -1,0 +1,106 @@
+{
+ "per_combo_joint": {
+  "result": [
+   "Esito misto (segni discordi AF/AS)",
+   {
+    "pair": "SERPT/RR-10",
+    "neg": [
+     [
+      "SERPT/RR-10",
+      "AF"
+     ]
+    ],
+    "pos": [
+     [
+      "SEPT/FIFO",
+      "AF"
+     ],
+     [
+      "SEPT/FIFO",
+      "AS"
+     ],
+     [
+      "SERPT/RR-10",
+      "AS"
+     ]
+    ]
+   }
+  ]
+ },
+ "delta_max_sensitivity": {
+  "result": [
+   "Rifiutata (vantaggio che cala)",
+   {
+    "pos": [
+     [
+      "SEPT/FIFO",
+      "AF"
+     ],
+     [
+      "SEPT/FIFO",
+      "AS"
+     ],
+     [
+      "SERPT/RR-10",
+      "AS"
+     ]
+    ],
+    "abs_diff_grows": [
+     [
+      "SEPT/FIFO",
+      "AF"
+     ],
+     [
+      "SEPT/FIFO",
+      "AS"
+     ],
+     [
+      "SERPT/RR-10",
+      "AS"
+     ]
+    ],
+    "note": "R sale ma la differenza assoluta cresce: si riporta"
+   }
+  ]
+ },
+ "Dbar": {
+  "SEPT/FIFO|AF": 0.23342181678373541,
+  "SEPT/FIFO|AS": 0.7633851290906145,
+  "SERPT/RR-10|AF": -0.02392862918769257,
+  "SERPT/RR-10|AS": 0.36042225786285165
+ },
+ "dose": {
+  "SEPT/FIFO|AF": [
+   0.004562242208276374,
+   0.07723164675490961,
+   0.23342181678373541
+  ],
+  "SEPT/FIFO|AS": [
+   0.030063747997012124,
+   0.2878398047404809,
+   0.7633851290906145
+  ],
+  "SERPT/RR-10|AF": [
+   -0.0003591298620078079,
+   -0.019158893849172437,
+   -0.02392862918769257
+  ],
+  "SERPT/RR-10|AS": [
+   -0.011022642349872588,
+   -0.10607750893345982,
+   0.36042225786285165
+  ]
+ },
+ "absdiff_grows": {
+  "SEPT/FIFO|AF": true,
+  "SEPT/FIFO|AS": true,
+  "SERPT/RR-10|AF": true,
+  "SERPT/RR-10|AS": true
+ },
+ "delta_per_combo": {
+  "SEPT/FIFO|AF": 0.035236018911537784,
+  "SEPT/FIFO|AS": 0.18445907286837715,
+  "SERPT/RR-10|AF": 0.012465165658844644,
+  "SERPT/RR-10|AS": 0.17751633933190558
+ }
+}

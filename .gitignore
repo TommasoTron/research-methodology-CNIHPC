@@ -1,0 +1,25 @@
+engine/build/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# preprocessed Azure 2019 trace (regenerate with python -m faasburst.data)
+out/data/
+# raw traces live outside the repo (../data/)
+data/
+*.csv.gz
+
+# LaTeX
+*.aux
+*.log
+!out/logs/*.log
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+out/logs/v1_log.jsonl
+out/logs/v3_log.jsonl

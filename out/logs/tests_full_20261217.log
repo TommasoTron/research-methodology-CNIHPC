@@ -1,0 +1,68 @@
+.........sssssss.ss.............................s....................... [ 38%]
+........................................................................ [ 77%]
+..............s......................ss...s                              [100%]
+=============================== warnings summary ===============================
+tests/test_data_instances.py::test_cdf_D9_reproduces_the_seven_percentiles
+tests/test_data_instances.py::test_seed_D4_deterministic_and_replica_independent
+tests/test_data_instances.py::test_chain_nested_load_in_range_and_target[1]
+tests/test_tiers.py::test_tier2mf_and_scale_load
+tests/test_v3_generator.py::test_counts_identical_across_conditions
+tests/test_v3_generator.py::test_R2_on_real_instance_aggregate_and_counts
+tests/test_v3_generator.py::test_peak_table_on_real_instances
+  /home/tommaso-tron/Documents/research/faas-burst/.venv/lib/python3.12/site-packages/_pytest/runner.py:250: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.
+  Plugin: /home/tommaso-tron/Documents/research/faas-burst-repo/tests/conftest.py, Hook: pytest_runtest_call
+  Skipped: missing input: /home/tommaso-tron/Documents/research/faas-burst-repo/out/data/counts_d01.npy
+  For more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning
+    lambda: runtest_hook(item=item, **kwds),
+
+tests/test_data_instances.py::test_quantization_2_pow_minus_10
+  /home/tommaso-tron/Documents/research/faas-burst/.venv/lib/python3.12/site-packages/_pytest/runner.py:250: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.
+  Plugin: /home/tommaso-tron/Documents/research/faas-burst-repo/tests/conftest.py, Hook: pytest_runtest_call
+  Skipped: missing input: /home/tommaso-tron/Documents/research/faas-burst-repo/out/data/counts_d02.npy
+  For more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning
+    lambda: runtest_hook(item=item, **kwds),
+
+tests/test_data_instances.py::test_chain_nested_load_in_range_and_target[2]
+tests/test_v3_generator.py::test_order_assertions_real_instance
+  /home/tommaso-tron/Documents/research/faas-burst/.venv/lib/python3.12/site-packages/_pytest/runner.py:250: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.
+  Plugin: /home/tommaso-tron/Documents/research/faas-burst-repo/tests/conftest.py, Hook: pytest_runtest_call
+  Skipped: missing input: /home/tommaso-tron/Documents/research/faas-burst-repo/out/data/counts_d06.npy
+  For more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning
+    lambda: runtest_hook(item=item, **kwds),
+
+tests/test_data_instances.py::test_chain_nested_load_in_range_and_target[3]
+tests/test_fifo_variants.py::test_forward_selection_is_default_load_in_band
+  /home/tommaso-tron/Documents/research/faas-burst/.venv/lib/python3.12/site-packages/_pytest/runner.py:250: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.
+  Plugin: /home/tommaso-tron/Documents/research/faas-burst-repo/tests/conftest.py, Hook: pytest_runtest_call
+  Skipped: missing input: /home/tommaso-tron/Documents/research/faas-burst-repo/out/data/counts_d10.npy
+  For more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning
+    lambda: runtest_hook(item=item, **kwds),
+
+tests/test_data_instances.py::test_chain_deterministic_given_seed
+  /home/tommaso-tron/Documents/research/faas-burst/.venv/lib/python3.12/site-packages/_pytest/runner.py:250: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.
+  Plugin: /home/tommaso-tron/Documents/research/faas-burst-repo/tests/conftest.py, Hook: pytest_runtest_call
+  Skipped: missing input: /home/tommaso-tron/Documents/research/faas-burst-repo/out/data/counts_d09.npy
+  For more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning
+    lambda: runtest_hook(item=item, **kwds),
+
+tests/test_fifo_variants.py::test_legacy_env_reproduces_archived_numbers
+  /home/tommaso-tron/Documents/research/faas-burst/.venv/lib/python3.12/site-packages/_pytest/runner.py:250: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.
+  Plugin: /home/tommaso-tron/Documents/research/faas-burst-repo/tests/conftest.py, Hook: pytest_runtest_call
+  Skipped: missing input: /home/tommaso-tron/Documents/research/faas-burst-repo/out/archive_7pct/v2/summary.csv
+  For more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning
+    lambda: runtest_hook(item=item, **kwds),
+
+tests/test_tier1c.py: 12 warnings
+  /home/tommaso-tron/Documents/research/faas-burst-repo/faasburst/analysis.py:257: RuntimeWarning: divide by zero encountered in scalar divide
+    t = (x.mean() - delta) / (x.std(ddof=1) / np.sqrt(n))
+
+tests/test_tier1c.py: 12 warnings
+  /home/tommaso-tron/Documents/research/faas-burst-repo/faasburst/analysis.py:268: RuntimeWarning: divide by zero encountered in scalar divide
+    p_lo = float(stats.t.sf((m + delta) / se, n - 1))
+
+tests/test_tier1c.py: 12 warnings
+  /home/tommaso-tron/Documents/research/faas-burst-repo/faasburst/analysis.py:269: RuntimeWarning: divide by zero encountered in scalar divide
+    p_hi = float(stats.t.cdf((m - delta) / se, n - 1))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+173 passed, 14 skipped, 50 warnings in 73.20s (0:01:13)

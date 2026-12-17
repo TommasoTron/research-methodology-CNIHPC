@@ -1,0 +1,144 @@
+{
+ "c2_med": 0.9970630301194913,
+ "c2_p90": 5.369830177956317,
+ "alpha_med": 0.9695631940628877,
+ "alpha_star": 0.16645520138979697,
+ "c2_p90_ci": [
+  0.8974268739487715,
+  7.421697701170269
+ ],
+ "alpha_star_ci": [
+  0.11582772652025594,
+  1.0790586362837167
+ ],
+ "alpha_mild": 16.0,
+ "alpha_stress": 0.1,
+ "notes": [
+  "collisione: stress 0.25 -> 0.1"
+ ],
+ "r_p95": 21.134999999999998,
+ "chi_low": 0.03,
+ "target_invH": 11.044956887328015,
+ "sensitivity": [
+  {
+   "cv": 0.05,
+   "align": 0.3,
+   "n_func": 412,
+   "c2_p90": 8.723412783922297,
+   "alpha_star": 0.09605680036285046
+  },
+  {
+   "cv": 0.05,
+   "align": 0.5,
+   "n_func": 412,
+   "c2_p90": 8.723412783922297,
+   "alpha_star": 0.09605680036285046
+  },
+  {
+   "cv": 0.05,
+   "align": 0.7,
+   "n_func": 412,
+   "c2_p90": 8.723412783922297,
+   "alpha_star": 0.09605680036285046
+  },
+  {
+   "cv": 0.1,
+   "align": 0.3,
+   "n_func": 411,
+   "c2_p90": 5.369830177956317,
+   "alpha_star": 0.16645520138979697
+  },
+  {
+   "cv": 0.1,
+   "align": 0.5,
+   "n_func": 411,
+   "c2_p90": 5.369830177956317,
+   "alpha_star": 0.16645520138979697
+  },
+  {
+   "cv": 0.1,
+   "align": 0.7,
+   "n_func": 411,
+   "c2_p90": 5.369830177956317,
+   "alpha_star": 0.16645520138979697
+  },
+  {
+   "cv": 0.2,
+   "align": 0.3,
+   "n_func": 393,
+   "c2_p90": 5.165966427929451,
+   "alpha_star": 0.17368171190912268
+  },
+  {
+   "cv": 0.2,
+   "align": 0.5,
+   "n_func": 393,
+   "c2_p90": 5.165966427929451,
+   "alpha_star": 0.17368171190912268
+  },
+  {
+   "cv": 0.2,
+   "align": 0.7,
+   "n_func": 393,
+   "c2_p90": 5.165966427929451,
+   "alpha_star": 0.17368171190912268
+  }
+ ],
+ "frozen_at": "2026-11-24",
+ "confirm_replica": {
+  "instances": [
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020
+  ],
+  "seeds": [
+   3,
+   4
+  ]
+ },
+ "note": "Ricongelato il 2026-11-24 con il modello di durate (sei percentili) e la selezione delle istanze (forward, Alg. 4) del paper base (analisi principale paper-faithful); calibrazione, pilota e delta ricalcolati con la stessa procedura del freeze del 2026-11-19 (target_invH dalle nuove istanze). Vecchio freeze (7 percentili, riscansione): out/archive_7pct/DESIGN_FREEZE_7pct.json",
+ "delta": 0.18445907286837715,
+ "delta_per_combo": {
+  "SEPT/FIFO|AF": {
+   "delta": 0.035236018911537784,
+   "Dbar_pilot": 0.24692636010784633,
+   "n": 5
+  },
+  "SEPT/FIFO|AS": {
+   "delta": 0.18445907286837715,
+   "Dbar_pilot": 0.7115994819403204,
+   "n": 5
+  },
+  "SERPT/RR-10|AF": {
+   "delta": 0.012465165658844644,
+   "Dbar_pilot": -0.0223510755768618,
+   "n": 5
+  },
+  "SERPT/RR-10|AS": {
+   "delta": 0.17751633933190558,
+   "Dbar_pilot": 0.35044722198249456,
+   "n": 5
+  }
+ },
+ "delta_n_main": 20,
+ "delta_rule": "per_combo_joint",
+ "delta_sensitivity_max": 0.18445907286837715,
+ "delta_note": "'delta' scalare = massimo dei delta per combinazione, tenuto per retrocompatibilita' (v3.5); dalla v3.6 la regola usa delta_per_combo (delta_rule) e il massimo e' solo sensibilita'"
+}

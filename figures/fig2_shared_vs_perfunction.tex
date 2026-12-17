@@ -1,0 +1,42 @@
+% src: schematic (not data). c^2 values: out/tier1/eval.json (high level, 20 instances), cf. main.tex Sec. 3.3; bar patterns are illustrative. Adapted from slides.tex (RQ2 slide).
+% Needs \usepackage{tikz} in the preamble. Include with \input{figs/fig2_shared_vs_perfunction.tex} inside a figure (centered).
+\begin{tikzpicture}[font=\scriptsize]
+  % illustrative per-second weights (12 seconds) of 4 functions and of the node (their sum)
+  \def\fshA{0.4,0.4,3,0.4,0.4,0.4,3,0.4,0.4,3,0.4,0.4}
+  \def\fshB{0.4,0.4,2.6,0.4,0.4,0.4,2.6,0.4,0.4,2.6,0.4,0.4}
+  \def\fshC{0.4,0.4,3.2,0.4,0.4,0.4,3.2,0.4,0.4,3.2,0.4,0.4}
+  \def\fshD{0.4,0.4,2.8,0.4,0.4,0.4,2.8,0.4,0.4,2.8,0.4,0.4}
+  \def\fshN{1.6,1.6,11.6,1.6,1.6,1.6,11.6,1.6,1.6,11.6,1.6,1.6}
+  \def\fpfA{3,0.4,0.4,0.4,3,0.4,0.4,0.4,3,0.4,0.4,0.4}
+  \def\fpfB{0.4,2.6,0.4,0.4,0.4,2.6,0.4,0.4,0.4,2.6,0.4,0.4}
+  \def\fpfC{0.4,0.4,3.2,0.4,0.4,0.4,3.2,0.4,0.4,0.4,3.2,0.4}
+  \def\fpfD{0.4,0.4,0.4,2.8,0.4,0.4,0.4,2.8,0.4,0.4,0.4,2.8}
+  \def\fpfN{4.2,3.8,4.4,4,4.2,3.8,4.4,4,4.2,3.8,4.4,4}
+  % \fbarrow{x}{y}{colour}{scale}{list}: one row of 12 bars
+  \def\fbarrow#1#2#3#4#5{%
+    \draw[gray!60, line width=0.3pt] (#1+0.3,#2) -- (#1+0.32*12+0.4,#2);
+    \foreach \h [count=\i] in #5{\fill[#3] (#1+\i*0.32,#2) rectangle ++(0.25,\h*#4);}}
+  % ---- shared bursts
+  \node[font=\footnotesize\bfseries] at (2.6,0.85) {Shared bursts};
+  \fbarrow{1.0}{0}{gray!70}{0.09}{\fshA}
+  \fbarrow{1.0}{-0.4}{gray!70}{0.09}{\fshB}
+  \fbarrow{1.0}{-0.8}{gray!70}{0.09}{\fshC}
+  \fbarrow{1.0}{-1.2}{gray!70}{0.09}{\fshD}
+  \fbarrow{1.0}{-2.4}{blue!60!black}{0.075}{\fshN}
+  \foreach \k in {1,...,4}{\node[anchor=east,gray!70!black] at (1.15,{0.1-0.4*(\k-1)}) {$f_\k$};}
+  \node[anchor=east,blue!60!black] at (1.15,-2.2) {node};
+  \draw[dashed, gray] (0.4,-1.65) -- (5.6,-1.65);
+  \node[anchor=west, gray!70!black] at (0.4,-1.5) {sum};
+  \node at (2.6,-2.85) {$c^2=5.66$};
+  % ---- per-function bursts
+  \node[font=\footnotesize\bfseries] at (9.8,0.85) {Per-function bursts};
+  \fbarrow{8.2}{0}{gray!70}{0.09}{\fpfA}
+  \fbarrow{8.2}{-0.4}{gray!70}{0.09}{\fpfB}
+  \fbarrow{8.2}{-0.8}{gray!70}{0.09}{\fpfC}
+  \fbarrow{8.2}{-1.2}{gray!70}{0.09}{\fpfD}
+  \fbarrow{8.2}{-2.4}{blue!60!black}{0.075}{\fpfN}
+  \foreach \k in {1,...,4}{\node[anchor=east,gray!70!black] at (8.35,{0.1-0.4*(\k-1)}) {$f_\k$};}
+  \node[anchor=east,blue!60!black] at (8.35,-2.2) {node};
+  \draw[dashed, gray] (7.6,-1.65) -- (12.8,-1.65);
+  \node at (9.8,-2.85) {$c^2=0.55$};
+\end{tikzpicture}

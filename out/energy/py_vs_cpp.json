@@ -1,0 +1,88 @@
+{
+ "config": {
+  "instances": [
+   1,
+   7,
+   14
+  ],
+  "conds": [
+   "A0",
+   "A3(alpha_star)"
+  ],
+  "chi": 0.9,
+  "m": 20,
+  "cpp_reps": 3,
+  "py_limit_cpu_s": 900
+ },
+ "per_policy": {
+  "FIFO": {
+   "ratio_sim_median": 30.632467610073203,
+   "ratio_sim_min": 21.90763916666667,
+   "ratio_sim_max": 40.32884606557374,
+   "ratio_proc_median": 17.324903634889736,
+   "py_cpu_s_median": 0.312192907,
+   "cpp_cpu_s_median": 0.013600000000000001,
+   "n": 6,
+   "n_timed_out": 0
+  },
+  "RR-10": {
+   "ratio_sim_median": 49.69452037793013,
+   "ratio_sim_min": 42.55725605562083,
+   "ratio_sim_max": 53.63317143270623,
+   "ratio_proc_median": 47.75528143882751,
+   "py_cpu_s_median": 13.081416535999999,
+   "cpp_cpu_s_median": 0.26585000000000003,
+   "n": 6,
+   "n_timed_out": 0
+  },
+  "SEPT": {
+   "ratio_sim_median": 26.838138956548512,
+   "ratio_sim_min": 22.339594741035857,
+   "ratio_sim_max": 33.34340863070537,
+   "ratio_proc_median": 20.010956292100985,
+   "py_cpu_s_median": 0.5459082675,
+   "cpp_cpu_s_median": 0.022699999999999998,
+   "n": 6,
+   "n_timed_out": 0
+  },
+  "SERPT": {
+   "ratio_sim_median": 24.337866878676465,
+   "ratio_sim_min": 21.754917761615282,
+   "ratio_sim_max": 34.08100603441408,
+   "ratio_proc_median": 23.70796423456827,
+   "py_cpu_s_median": 20.6462310215,
+   "cpp_cpu_s_median": 0.886,
+   "n": 6,
+   "n_timed_out": 0
+  },
+  "SPT": {
+   "ratio_sim_median": 19.61834712039297,
+   "ratio_sim_min": 13.369276399999999,
+   "ratio_sim_max": 29.80739048387097,
+   "ratio_proc_median": 14.417723156236692,
+   "py_cpu_s_median": 0.371557935,
+   "cpp_cpu_s_median": 0.0225,
+   "n": 6,
+   "n_timed_out": 0
+  },
+  "SRPT": {
+   "ratio_sim_median": 33.21283350037158,
+   "ratio_sim_min": 31.681965840867974,
+   "ratio_sim_max": 37.92657117647066,
+   "ratio_proc_median": 29.26059777866925,
+   "py_cpu_s_median": 1.6131303404999997,
+   "cpp_cpu_s_median": 0.0493,
+   "n": 6,
+   "n_timed_out": 0
+  }
+ },
+ "n_timed_out": 0,
+ "max_rel_AF_diff_py_vs_cpp": 3.0540243203147554e-16,
+ "overall_equal_mix": {
+  "ratio_of_sums_sim": 32.39627574511287,
+  "ratio_of_sums_proc": 30.904946285146092,
+  "mean_of_policy_median_ratios": 30.72236240733214,
+  "geomean_ratio_sim": 29.696343773389227,
+  "note": "se timed_out>0 i tempi Python sono limiti inferiori"
+ }
+}

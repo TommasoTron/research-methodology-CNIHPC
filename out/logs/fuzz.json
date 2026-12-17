@@ -1,0 +1,30 @@
+{
+ "instances": 1500,
+ "total": {
+  "SEPT/int": 125,
+  "SERPT/int": 125,
+  "SRPT/int": 125,
+  "SPT/int": 125,
+  "FIFO/int": 125,
+  "RR/int": 250,
+  "SEPT/q10": 125,
+  "SERPT/q10": 125,
+  "SRPT/q10": 125,
+  "SPT/q10": 125,
+  "FIFO/q10": 125
+ },
+ "mismatches": {
+  "SEPT/int": 0,
+  "SERPT/int": 0,
+  "SRPT/int": 0,
+  "SPT/int": 0,
+  "FIFO/int": 0,
+  "RR/int": 0,
+  "SEPT/q10": 0,
+  "SERPT/q10": 0,
+  "SRPT/q10": 0,
+  "SPT/q10": 0,
+  "FIFO/q10": 0
+ },
+ "note": "SEPT: stimatore condiviso con il brute"
+}

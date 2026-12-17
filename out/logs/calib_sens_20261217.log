@@ -1,0 +1,26 @@
+21:19:13 start n=10000 seed=0 procs=4 chunk=500 out=out/calib_sens pid=288062
+21:19:15 trace loaded: 411 non-periodic functions, target_invH=11.0450
+21:19:15 chunks: 0 already done (resumed), 20 to run
+21:19:34 chunk 1500-1999 done (23 qualifying); 1/20 chunks, elapsed 19s, ETA 370s
+21:19:35 chunk 500-999 done (23 qualifying); 2/20 chunks, elapsed 20s, ETA 180s
+21:19:35 chunk 1000-1499 done (18 qualifying); 3/20 chunks, elapsed 20s, ETA 115s
+21:19:36 chunk 0-499 done (22 qualifying); 4/20 chunks, elapsed 21s, ETA 84s
+21:19:55 chunk 2500-2999 done (21 qualifying); 5/20 chunks, elapsed 41s, ETA 122s
+21:19:56 chunk 3000-3499 done (19 qualifying); 6/20 chunks, elapsed 41s, ETA 96s
+21:19:56 chunk 3500-3999 done (20 qualifying); 7/20 chunks, elapsed 41s, ETA 77s
+21:19:56 chunk 2000-2499 done (27 qualifying); 8/20 chunks, elapsed 42s, ETA 63s
+21:20:16 chunk 4500-4999 done (26 qualifying); 9/20 chunks, elapsed 62s, ETA 76s
+21:20:17 chunk 4000-4499 done (24 qualifying); 10/20 chunks, elapsed 63s, ETA 63s
+21:20:18 chunk 5000-5499 done (23 qualifying); 11/20 chunks, elapsed 63s, ETA 52s
+21:20:18 chunk 5500-5999 done (23 qualifying); 12/20 chunks, elapsed 63s, ETA 42s
+21:20:38 chunk 6500-6999 done (27 qualifying); 13/20 chunks, elapsed 84s, ETA 45s
+21:20:39 chunk 6000-6499 done (25 qualifying); 14/20 chunks, elapsed 84s, ETA 36s
+21:20:39 chunk 7000-7499 done (20 qualifying); 15/20 chunks, elapsed 84s, ETA 28s
+21:20:40 chunk 7500-7999 done (22 qualifying); 16/20 chunks, elapsed 86s, ETA 21s
+21:21:00 chunk 8000-8499 done (32 qualifying); 17/20 chunks, elapsed 106s, ETA 19s
+21:21:01 chunk 9000-9499 done (33 qualifying); 18/20 chunks, elapsed 106s, ETA 12s
+21:21:01 chunk 8500-8999 done (25 qualifying); 19/20 chunks, elapsed 106s, ETA 6s
+21:21:02 chunk 9500-9999 done (25 qualifying); 20/20 chunks, elapsed 108s, ETA 0s
+21:21:02 all draws done; summarising (bootstrap)
+21:21:10 DONE: 357 qualifying; alpha*=0.2231 (CI 0.1564-0.2322) vs frozen 0.1665; alpha_med=0.9765 vs 0.9696; first200 matches freeze: True
+21:21:10 wrote out/calib_sens/summary.json and out/calib_sens/summary.md

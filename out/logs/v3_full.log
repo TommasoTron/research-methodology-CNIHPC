@@ -1,0 +1,18 @@
+............................F..                                          [100%]
+=================================== FAILURES ===================================
+____________________ test_cu_ks_power_A3_low_alpha_large_N _____________________
+
+ks_table = {('A0', 10, None, 1): (0.038, 1000), ('A0p', 10, None, 1): (0.043, 1000), ('A3', 10, 16, 1): (0.064, 1000), ('A1', 10, 16, 10): (0.053, 1000), ...}
+
+    def test_cu_ks_power_A3_low_alpha_large_N(ks_table):
+        for (c, N, a, F), (r, reps) in ks_table.items():
+>           if c == "A3" and a <= 4 and N >= 1000: assert r >= 0.80, (N, a, r)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: (1000, 4, 0.797)
+E           assert 0.797 >= 0.8
+
+tests/test_v3_generator.py:191: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_v3_generator.py::test_cu_ks_power_A3_low_alpha_large_N - As...
+1 failed, 30 passed in 204.21s (0:03:24)
+exit=1

@@ -1,0 +1,1407 @@
+{
+ "parametri": {
+  "TDP_W": 28.0,
+  "N_CORES": 8,
+  "P_core_W": 3.5,
+  "PM_W_per_GB": 0.3725,
+  "PUE": 1.0,
+  "u_c": 1.0,
+  "RAM_GB": 1.6,
+  "RAM_GB_alto": 6.0,
+  "CI_gCO2e_kWh": {
+   "Svezia 2024": 34.91,
+   "Italia 2024": 281.4,
+   "Mondo 2024": 471.08
+  },
+  "utilizzo_misurato_tier0": 3.819830949284785,
+  "py_ratio": 32.39627574511287,
+  "py_ratio_fonte": "out/energy/py_vs_cpp.json (chiave ratio_of_sums_sim)",
+  "pereira_py_cpp": {
+   "energy": 56.62686567164178,
+   "time": 46.08974358974359
+  },
+  "rss_max_gb_tier0": 1.610376
+ },
+ "strati": [
+  {
+   "strato": "preprocessing dati (trace Azure)",
+   "core_s": 300.0,
+   "wall_s": 300.0,
+   "engine_core_s": 0.0,
+   "metodo": "IPOTESI 300 s x 1 core (nessun time; data.log senza tempi)",
+   "misurato": false,
+   "motore_quota": 0.0,
+   "base": {
+    "core_s": 300.0,
+    "kwh": 0.0003413333333333333,
+    "g_SE": 0.011915946666666665,
+    "g_IT": 0.09605119999999999,
+    "g_WORLD": 0.16079530666666664
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 300.0,
+    "kwh": 0.00074875,
+    "g_SE": 0.026138862499999995,
+    "g_IT": 0.21069824999999998,
+    "g_WORLD": 0.35272115
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 300.0,
+    "kwh": 0.0003413333333333333,
+    "g_SE": 0.011915946666666665,
+    "g_IT": 0.09605119999999999,
+    "g_WORLD": 0.16079530666666664
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 300.0,
+    "kwh": 0.0003413333333333333,
+    "g_SE": 0.011915946666666665,
+    "g_IT": 0.09605119999999999,
+    "g_WORLD": 0.16079530666666664
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 300.0,
+    "kwh": 0.0003413333333333333,
+    "g_SE": 0.011915946666666665,
+    "g_IT": 0.09605119999999999,
+    "g_WORLD": 0.16079530666666664
+   },
+   "livello": "19-21 nov (7 pct)"
+  },
+  {
+   "strato": "calibrazione (trace 2021)",
+   "core_s": 300.0,
+   "wall_s": 300.0,
+   "engine_core_s": 0.0,
+   "metodo": "IPOTESI 300 s x 1 core (calibration.log vuoto)",
+   "misurato": false,
+   "motore_quota": 0.0,
+   "base": {
+    "core_s": 300.0,
+    "kwh": 0.0003413333333333333,
+    "g_SE": 0.011915946666666665,
+    "g_IT": 0.09605119999999999,
+    "g_WORLD": 0.16079530666666664
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 300.0,
+    "kwh": 0.00074875,
+    "g_SE": 0.026138862499999995,
+    "g_IT": 0.21069824999999998,
+    "g_WORLD": 0.35272115
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 300.0,
+    "kwh": 0.0003413333333333333,
+    "g_SE": 0.011915946666666665,
+    "g_IT": 0.09605119999999999,
+    "g_WORLD": 0.16079530666666664
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 300.0,
+    "kwh": 0.0003413333333333333,
+    "g_SE": 0.011915946666666665,
+    "g_IT": 0.09605119999999999,
+    "g_WORLD": 0.16079530666666664
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 300.0,
+    "kwh": 0.0003413333333333333,
+    "g_SE": 0.011915946666666665,
+    "g_IT": 0.09605119999999999,
+    "g_WORLD": 0.16079530666666664
+   },
+   "livello": "19-21 nov (7 pct)"
+  },
+  {
+   "strato": "test V0-V3 ridotti (all_tests, rr_fuzz, v3_ks)",
+   "core_s": 383.274,
+   "wall_s": 134.89100000000002,
+   "engine_core_s": 0.0,
+   "metodo": "user+sys da .time",
+   "misurato": true,
+   "motore_quota": 0.0,
+   "base": {
+    "core_s": 383.274,
+    "kwh": 0.0003949594544444445,
+    "g_SE": 0.013788034554655555,
+    "g_IT": 0.11114159048066667,
+    "g_WORLD": 0.1860574997996889
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 383.274,
+    "kwh": 0.0008023835791666666,
+    "g_SE": 0.02801121074870833,
+    "g_IT": 0.22579073917749998,
+    "g_WORLD": 0.3779868564738333
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 383.274,
+    "kwh": 0.0003949594544444445,
+    "g_SE": 0.013788034554655555,
+    "g_IT": 0.11114159048066667,
+    "g_WORLD": 0.1860574997996889
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 383.274,
+    "kwh": 0.0003949594544444445,
+    "g_SE": 0.013788034554655555,
+    "g_IT": 0.11114159048066667,
+    "g_WORLD": 0.1860574997996889
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 383.274,
+    "kwh": 0.0003949594544444445,
+    "g_SE": 0.013788034554655555,
+    "g_IT": 0.11114159048066667,
+    "g_WORLD": 0.1860574997996889
+   },
+   "livello": "19-21 nov (7 pct)"
+  },
+  {
+   "strato": "test pytest v3.6 (142 test)",
+   "core_s": 332.0,
+   "wall_s": 83.0,
+   "engine_core_s": 0.0,
+   "metodo": "wall 82,9 s x 4 processi (ipotesi, nessun time)",
+   "misurato": false,
+   "motore_quota": 0.0,
+   "base": {
+    "core_s": 332.0,
+    "kwh": 0.00033651888888888893,
+    "g_SE": 0.011747874411111112,
+    "g_IT": 0.09469641533333334,
+    "g_WORLD": 0.1585273181777778
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 332.0,
+    "kwh": 0.0006740291666666667,
+    "g_SE": 0.023530358208333334,
+    "g_IT": 0.1896718075,
+    "g_WORLD": 0.31752165983333336
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 332.0,
+    "kwh": 0.00033651888888888893,
+    "g_SE": 0.011747874411111112,
+    "g_IT": 0.09469641533333334,
+    "g_WORLD": 0.1585273181777778
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 332.0,
+    "kwh": 0.00033651888888888893,
+    "g_SE": 0.011747874411111112,
+    "g_IT": 0.09469641533333334,
+    "g_WORLD": 0.1585273181777778
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 332.0,
+    "kwh": 0.00033651888888888893,
+    "g_SE": 0.011747874411111112,
+    "g_IT": 0.09469641533333334,
+    "g_WORLD": 0.1585273181777778
+   },
+   "livello": "19-21 nov (7 pct)"
+  },
+  {
+   "strato": "V3_FULL (1000 repliche)",
+   "core_s": 816.8,
+   "wall_s": 204.2,
+   "engine_core_s": 0.0,
+   "metodo": "wall 204 s x 4 processi (ipotesi, DECISIONS/REPORT)",
+   "misurato": false,
+   "motore_quota": 0.0,
+   "base": {
+    "core_s": 816.8,
+    "kwh": 0.0008279175555555555,
+    "g_SE": 0.02890260186444444,
+    "g_IT": 0.2329760001333333,
+    "g_WORLD": 0.3900154020711111
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 816.8,
+    "kwh": 0.0016582741666666665,
+    "g_SE": 0.057890351158333325,
+    "g_IT": 0.4666383504999999,
+    "g_WORLD": 0.7811797944333332
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 816.8,
+    "kwh": 0.0008279175555555555,
+    "g_SE": 0.02890260186444444,
+    "g_IT": 0.2329760001333333,
+    "g_WORLD": 0.3900154020711111
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 816.8,
+    "kwh": 0.0008279175555555555,
+    "g_SE": 0.02890260186444444,
+    "g_IT": 0.2329760001333333,
+    "g_WORLD": 0.3900154020711111
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 816.8,
+    "kwh": 0.0008279175555555555,
+    "g_SE": 0.02890260186444444,
+    "g_IT": 0.2329760001333333,
+    "g_WORLD": 0.3900154020711111
+   },
+   "livello": "19-21 nov (7 pct)"
+  },
+  {
+   "strato": "V2 (240 run)",
+   "core_s": 40.567,
+   "wall_s": 11.512,
+   "engine_core_s": 28.439799999999998,
+   "metodo": "user+sys da v2_time.log",
+   "misurato": true,
+   "motore_quota": 0.7010575097986047,
+   "base": {
+    "core_s": 40.567,
+    "kwh": 4.134601444444445e-05,
+    "g_SE": 0.0014433893642555554,
+    "g_IT": 0.011634768464666666,
+    "g_WORLD": 0.01947728048448889
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 40.567,
+    "kwh": 8.321015833333333e-05,
+    "g_SE": 0.0029048666274166662,
+    "g_IT": 0.023415338554999995,
+    "g_WORLD": 0.03919864138766666
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 933.4708029358609,
+    "kwh": 0.0009481463390216553,
+    "g_SE": 0.033099788695245984,
+    "g_IT": 0.2668083798006938,
+    "g_WORLD": 0.44665277738632136
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 1622.5839343283578,
+    "kwh": 0.0016479843385491604,
+    "g_SE": 0.057531133258751185,
+    "g_IT": 0.4637427928677337,
+    "g_WORLD": 0.7763324622037384
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 1322.9102897435896,
+    "kwh": 0.001343646785855118,
+    "g_SE": 0.04690670929420216,
+    "g_IT": 0.37810220553963014,
+    "g_WORLD": 0.632965127880629
+   },
+   "livello": "19-21 nov (7 pct)"
+  },
+  {
+   "strato": "pilota + prova di fumo pilota",
+   "core_s": 59.461999999999996,
+   "wall_s": 16.689999999999998,
+   "engine_core_s": 44.807,
+   "metodo": "user+sys (.time e GNU time)",
+   "misurato": true,
+   "motore_quota": 0.753540076014934,
+   "base": {
+    "core_s": 59.461999999999996,
+    "kwh": 6.05734e-05,
+    "g_SE": 0.002114617394,
+    "g_IT": 0.01704535476,
+    "g_WORLD": 0.028534917272
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 59.461999999999996,
+    "kwh": 0.00012185295833333333,
+    "g_SE": 0.004253886775416666,
+    "g_IT": 0.034289422475,
+    "g_WORLD": 0.05740249161166666
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 1466.2349273112723,
+    "kwh": 0.0014892403436258725,
+    "g_SE": 0.0519893803959792,
+    "g_IT": 0.4190722326963205,
+    "g_WORLD": 0.701551341075276
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 2551.9349701492533,
+    "kwh": 0.0025918374520735032,
+    "g_SE": 0.09048104545188598,
+    "g_IT": 0.7293430590134837,
+    "g_WORLD": 1.220962786922786
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 2079.798141025641,
+    "kwh": 0.002112352620128062,
+    "g_SE": 0.07374222996867064,
+    "g_IT": 0.5944160273040365,
+    "g_WORLD": 0.9950870722899273
+   },
+   "livello": "19-21 nov (7 pct)"
+  },
+  {
+   "strato": "Tier 0",
+   "core_s": 587.49,
+   "wall_s": 153.8,
+   "engine_core_s": 523.1868,
+   "metodo": "user+sys (GNU time)",
+   "misurato": true,
+   "motore_quota": 0.8905458816320276,
+   "base": {
+    "core_s": 587.49,
+    "kwh": 0.0005966332777777778,
+    "g_SE": 0.020828467727222223,
+    "g_IT": 0.16789260436666667,
+    "g_WORLD": 0.2810620044955556
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 587.49,
+    "kwh": 0.0011970279166666666,
+    "g_SE": 0.04178824457083333,
+    "g_IT": 0.33684365574999997,
+    "g_WORLD": 0.5638959109833334
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 17013.607039003215,
+    "kwh": 0.017278394754810397,
+    "g_SE": 0.6031887608904309,
+    "g_IT": 4.862140284003646,
+    "g_WORLD": 8.139506201096081
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 29690.731844776114,
+    "kwh": 0.030152817341860833,
+    "g_SE": 1.0526348534043617,
+    "g_IT": 8.485002799999638,
+    "g_WORLD": 14.2043891934038
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 24177.84866153846,
+    "kwh": 0.02455413555387964,
+    "g_SE": 0.8571848721859382,
+    "g_IT": 6.90953374486173,
+    "g_WORLD": 11.56696217672162
+   },
+   "livello": "19-21 nov (7 pct)"
+  },
+  {
+   "strato": "Tier 0 replica",
+   "core_s": 485.1185305591677,
+   "wall_s": 127.0,
+   "engine_core_s": 425.2617,
+   "metodo": "wall 127 s (log) x utilizzo 3.82 misurato in Tier 0 (ipotesi)",
+   "misurato": false,
+   "motore_quota": 0.876614009177975,
+   "base": {
+    "core_s": 485.1185305591677,
+    "kwh": 0.0004926685713769687,
+    "g_SE": 0.017199059826769975,
+    "g_IT": 0.13863693598547897,
+    "g_WORLD": 0.23208631060426238
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 485.1185305591677,
+    "kwh": 0.0009884430781317728,
+    "g_SE": 0.034506547857580186,
+    "g_IT": 0.27814788218628084,
+    "g_WORLD": 0.46563576524631556
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 13836.752127594633,
+    "kwh": 0.01405209752623096,
+    "g_SE": 0.49055872464072275,
+    "g_IT": 3.9542602438813916,
+    "g_WORLD": 6.61966210265688
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 24141.093991753194,
+    "kwh": 0.02451680886047614,
+    "g_SE": 0.855881797319222,
+    "g_IT": 6.899030013337985,
+    "g_WORLD": 11.5493783179931
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 19660.05954209763,
+    "kwh": 0.019966034768094755,
+    "g_SE": 0.6970142737541878,
+    "g_IT": 5.618442183741863,
+    "g_WORLD": 9.405599658554078
+   },
+   "livello": "19-21 nov (7 pct)"
+  },
+  {
+   "strato": "Tier 1",
+   "core_s": 132.29,
+   "wall_s": 34.02,
+   "engine_core_s": 101.3376,
+   "metodo": "user+sys (GNU time)",
+   "misurato": true,
+   "motore_quota": 0.7660261546602162,
+   "base": {
+    "core_s": 132.29,
+    "kwh": 0.00013424747777777778,
+    "g_SE": 0.004686579449222222,
+    "g_IT": 0.03777724024666666,
+    "g_WORLD": 0.06324130183155556
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 132.29,
+    "kwh": 0.0002691645,
+    "g_SE": 0.009396532695,
+    "g_IT": 0.0757428903,
+    "g_WORLD": 0.12679801266000001
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 3313.9132329479494,
+    "kwh": 0.0033653872386718614,
+    "g_SE": 0.11748566850203467,
+    "g_IT": 0.9470199689622617,
+    "g_WORLD": 1.5853666203935404
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 5769.383062686566,
+    "kwh": 0.005859072259695865,
+    "g_SE": 0.20454021258598265,
+    "g_IT": 1.6487429338784163,
+    "g_WORLD": 2.760091760097528
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 4701.5764,
+    "kwh": 0.004774647011280344,
+    "g_SE": 0.1666829271637968,
+    "g_IT": 1.3435856689742887,
+    "g_WORLD": 2.2492407140739443
+   },
+   "livello": "19-21 nov (7 pct)"
+  },
+  {
+   "strato": "Tier 2",
+   "core_s": 170.03,
+   "wall_s": 45.37,
+   "engine_core_s": 129.4785,
+   "metodo": "user+sys (GNU time)",
+   "misurato": true,
+   "motore_quota": 0.7615038522613656,
+   "base": {
+    "core_s": 170.03,
+    "kwh": 0.0001728182,
+    "g_SE": 0.006033083361999999,
+    "g_IT": 0.04863104148,
+    "g_WORLD": 0.081411197656
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 170.03,
+    "kwh": 0.00034697345833333335,
+    "g_SE": 0.012112843430416666,
+    "g_IT": 0.097638331175,
+    "g_WORLD": 0.16345225675166666
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 4235.172689063596,
+    "kwh": 0.0043012278873315,
+    "g_SE": 0.15015586554674265,
+    "g_IT": 1.2103655274950842,
+    "g_WORLD": 2.026222433164123
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 7372.51312686567,
+    "kwh": 0.007487395667056465,
+    "g_SE": 0.26138498273694116,
+    "g_IT": 2.106953140709689,
+    "g_WORLD": 3.527162350836959
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 6008.182365384615,
+    "kwh": 0.006101831429034553,
+    "g_SE": 0.21301493518759623,
+    "g_IT": 1.717055364130323,
+    "g_WORLD": 2.874450749589597
+   },
+   "livello": "19-21 nov (7 pct)"
+  },
+  {
+   "strato": "Tier 3",
+   "core_s": 322.94,
+   "wall_s": 84.15,
+   "engine_core_s": 275.5283,
+   "metodo": "user+sys (GNU time)",
+   "misurato": true,
+   "motore_quota": 0.853187279370781,
+   "base": {
+    "core_s": 322.94,
+    "kwh": 0.0003279009444444444,
+    "g_SE": 0.011447021970555554,
+    "g_IT": 0.09227132576666665,
+    "g_WORLD": 0.15446757690888888
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 322.94,
+    "kwh": 0.0006577556249999999,
+    "g_SE": 0.022962248868749993,
+    "g_IT": 0.18509243287499996,
+    "g_WORLD": 0.3098555198249999
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 8973.502482382182,
+    "kwh": 0.00911309464729071,
+    "g_SE": 0.3181381341369186,
+    "g_IT": 2.5644248337476054,
+    "g_WORLD": 4.292996626445707
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 15649.715732835819,
+    "kwh": 0.01589321174675042,
+    "g_SE": 0.5548320220790571,
+    "g_IT": 4.472349785535568,
+    "g_WORLD": 7.486974189659187
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 12746.44039871795,
+    "kwh": 0.012944751894010597,
+    "g_SE": 0.4519012886199099,
+    "g_IT": 3.642653182974582,
+    "g_WORLD": 6.098013722230512
+   },
+   "livello": "19-21 nov (7 pct)"
+  },
+  {
+   "strato": "Tier 1b",
+   "core_s": 68.75695708712612,
+   "wall_s": 18.0,
+   "engine_core_s": 52.1603,
+   "metodo": "wall 18 s (log) x utilizzo 3.82 (ipotesi)",
+   "misurato": false,
+   "motore_quota": 0.7586185050903941,
+   "base": {
+    "core_s": 68.75695708712612,
+    "kwh": 6.982704161248373e-05,
+    "g_SE": 0.002437662022691807,
+    "g_IT": 0.01964932950975292,
+    "g_WORLD": 0.032894122762808835
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 68.75695708712612,
+    "kwh": 0.0001400942945383615,
+    "g_SE": 0.0048906918223342,
+    "g_IT": 0.03942253448309493,
+    "g_WORLD": 0.06599562027113133
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 1706.3961188349367,
+    "kwh": 0.0017329532580431441,
+    "g_SE": 0.060497398238286156,
+    "g_IT": 0.4876530468133407,
+    "g_WORLD": 0.8163596207989643
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 2970.270958579663,
+    "kwh": 0.0030164981495949313,
+    "g_SE": 0.10530595040235904,
+    "g_IT": 0.8488425792960136,
+    "g_WORLD": 1.4210119483111803
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 2420.6515096512285,
+    "kwh": 0.0024583248132920366,
+    "g_SE": 0.08582011923202498,
+    "g_IT": 0.6917726024603791,
+    "g_WORLD": 1.1580676530456127
+   },
+   "livello": "19-21 nov (7 pct)"
+  },
+  {
+   "strato": "ricalibrazione (trace 2021, modello 6 pct)",
+   "core_s": 106.0,
+   "wall_s": 106.0,
+   "engine_core_s": 0.0,
+   "metodo": "wall 106 s da cal.start/end x 1 core (IPOTESI 1 core); il controllo legacy non e' cronometrato (non contato)",
+   "misurato": false,
+   "livello": "24 nov (6 pct, rerun)",
+   "motore_quota": 0.0,
+   "base": {
+    "core_s": 106.0,
+    "kwh": 0.00012060444444444444,
+    "g_SE": 0.004210301155555555,
+    "g_IT": 0.03393809066666666,
+    "g_WORLD": 0.05681434168888888
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 106.0,
+    "kwh": 0.00026455833333333334,
+    "g_SE": 0.009235731416666667,
+    "g_IT": 0.074446715,
+    "g_WORLD": 0.12462813966666667
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 106.0,
+    "kwh": 0.00012060444444444444,
+    "g_SE": 0.004210301155555555,
+    "g_IT": 0.03393809066666666,
+    "g_WORLD": 0.05681434168888888
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 106.0,
+    "kwh": 0.00012060444444444444,
+    "g_SE": 0.004210301155555555,
+    "g_IT": 0.03393809066666666,
+    "g_WORLD": 0.05681434168888888
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 106.0,
+    "kwh": 0.00012060444444444444,
+    "g_SE": 0.004210301155555555,
+    "g_IT": 0.03393809066666666,
+    "g_WORLD": 0.05681434168888888
+   }
+  },
+  {
+   "strato": "pilota + delta (24/11)",
+   "core_s": 72.57678803641092,
+   "wall_s": 19.0,
+   "engine_core_s": 13.6971,
+   "metodo": "wall 19 s da pilot.start/end x utilizzo 3.82 del Tier 0 del 19/11 (IPOTESI: nessun GNU time nel rerun)",
+   "misurato": false,
+   "livello": "24 nov (6 pct, rerun)",
+   "motore_quota": 0.18872562937241488,
+   "base": {
+    "core_s": 72.57678803641092,
+    "kwh": 7.370632170206618e-05,
+    "g_SE": 0.00257308769061913,
+    "g_IT": 0.02074095892696142,
+    "g_WORLD": 0.03472157402740934
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 72.57678803641092,
+    "kwh": 0.0001478773109016038,
+    "g_SE": 0.005162396923574989,
+    "g_IT": 0.04161267528771131,
+    "g_WORLD": 0.06966204361952752
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 502.61471654479635,
+    "kwh": 0.0005104370555949387,
+    "g_SE": 0.017819357610819306,
+    "g_IT": 0.14363698744441572,
+    "g_WORLD": 0.2404566881496637
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 834.5035298274556,
+    "kwh": 0.0008474911510290905,
+    "g_SE": 0.029585916082425546,
+    "g_IT": 0.23848400989958604,
+    "g_WORLD": 0.39923613142678394
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 690.1755149594878,
+    "kwh": 0.0007009169172790088,
+    "g_SE": 0.024469009582210197,
+    "g_IT": 0.19723802052231307,
+    "g_WORLD": 0.33018794139179547
+   }
+  },
+  {
+   "strato": "V2 (240 run, 24/11)",
+   "core_s": 22.91898569570871,
+   "wall_s": 6.0,
+   "engine_core_s": 12.7497,
+   "metodo": "wall 6 s (timings.txt) x utilizzo 3.82 del Tier 0 del 19/11 (IPOTESI: nessun GNU time nel rerun)",
+   "misurato": false,
+   "livello": "24 nov (6 pct, rerun)",
+   "motore_quota": 0.5562942518170523,
+   "base": {
+    "core_s": 22.91898569570871,
+    "kwh": 2.327568053749458e-05,
+    "g_SE": 0.0008125540075639356,
+    "g_IT": 0.006549776503250974,
+    "g_WORLD": 0.010964707587602946
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 22.91898569570871,
+    "kwh": 4.6698098179453824e-05,
+    "g_SE": 0.0016302306074447328,
+    "g_IT": 0.013140844827698304,
+    "g_WORLD": 0.021998540090377106
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 423.21208256317425,
+    "kwh": 0.00042979865532149684,
+    "g_SE": 0.015004271057273453,
+    "g_IT": 0.1209453416074692,
+    "g_WORLD": 0.2024695505488507
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 732.1448349494399,
+    "kwh": 0.0007435394180053352,
+    "g_SE": 0.02595696108256625,
+    "g_IT": 0.2092319922267013,
+    "g_WORLD": 0.35026654903395327
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 597.7996895418626,
+    "kwh": 0.0006071034200171907,
+    "g_SE": 0.021193980392800127,
+    "g_IT": 0.17083890239283747,
+    "g_WORLD": 0.2859942791016982
+   }
+  },
+  {
+   "strato": "Tier 0 (24/11)",
+   "core_s": 175.71222366710012,
+   "wall_s": 46.0,
+   "engine_core_s": 141.1072,
+   "metodo": "wall 46 s (timings.txt) x utilizzo 3.82 del Tier 0 del 19/11 (IPOTESI: nessun GNU time nel rerun)",
+   "misurato": false,
+   "livello": "24 nov (6 pct, rerun)",
+   "motore_quota": 0.8030585297659092,
+   "base": {
+    "core_s": 175.71222366710012,
+    "kwh": 0.00017844688412079181,
+    "g_SE": 0.006229580724656842,
+    "g_IT": 0.05021495319159081,
+    "g_WORLD": 0.0840627581716226
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 175.71222366710012,
+    "kwh": 0.00035801875270914603,
+    "g_SE": 0.012498434657076287,
+    "g_IT": 0.10074647701235369,
+    "g_WORLD": 0.1686554740262245
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 4605.95278448789,
+    "kwh": 0.004677636567598925,
+    "g_SE": 0.16329629257487846,
+    "g_IT": 1.3162869301223374,
+    "g_WORLD": 2.2035410342645014
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 8025.063483368592,
+    "kwh": 0.008149959880945981,
+    "g_SE": 0.2845150994438242,
+    "g_IT": 2.2933987104981988,
+    "g_WORLD": 3.839283100716033
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 6538.199690333768,
+    "kwh": 0.006639955594153922,
+    "g_SE": 0.23180084979191337,
+    "g_IT": 1.8684835041949135,
+    "g_WORLD": 3.127950281294029
+   }
+  },
+  {
+   "strato": "Tier 0 replica (24/11)",
+   "core_s": 179.5320546163849,
+   "wall_s": 47.0,
+   "engine_core_s": 140.56550000000001,
+   "metodo": "wall 47 s x utilizzo 3.82 del Tier 0 del 19/11 (IPOTESI: nessun GNU time nel rerun)",
+   "misurato": false,
+   "livello": "24 nov (6 pct, rerun)",
+   "motore_quota": 0.7829548895897913,
+   "base": {
+    "core_s": 179.5320546163849,
+    "kwh": 0.00018232616421037424,
+    "g_SE": 0.006365006392584164,
+    "g_IT": 0.051306582608799306,
+    "g_WORLD": 0.0858902094362231
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 179.5320546163849,
+    "kwh": 0.0003658017690723884,
+    "g_SE": 0.012770139758317079,
+    "g_IT": 0.1029366178169701,
+    "g_WORLD": 0.17232189737462072
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 4592.765252866048,
+    "kwh": 0.004664243794586044,
+    "g_SE": 0.16282875086899878,
+    "g_IT": 1.3125182037965126,
+    "g_WORLD": 2.1972319667535936
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 7998.7502411835485,
+    "kwh": 0.008123237118117979,
+    "g_SE": 0.28358220779349863,
+    "g_IT": 2.285878925038399,
+    "g_WORLD": 3.8266945416030174
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 6517.594407180488,
+    "kwh": 0.006619029624984609,
+    "g_SE": 0.23107032420821266,
+    "g_IT": 1.8625949364706686,
+    "g_WORLD": 3.1180924757377495
+   }
+  },
+  {
+   "strato": "Tier 1 (24/11)",
+   "core_s": 64.93712613784135,
+   "wall_s": 17.0,
+   "engine_core_s": 45.0881,
+   "metodo": "wall 17 s x utilizzo 3.82 del Tier 0 del 19/11 (IPOTESI: nessun GNU time nel rerun)",
+   "misurato": false,
+   "livello": "24 nov (6 pct, rerun)",
+   "motore_quota": 0.6943347000649823,
+   "base": {
+    "core_s": 64.93712613784135,
+    "kwh": 6.594776152290131e-05,
+    "g_SE": 0.0023022363547644843,
+    "g_IT": 0.018557700092544427,
+    "g_WORLD": 0.031066671498208347
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 64.93712613784135,
+    "kwh": 0.0001323112781751192,
+    "g_SE": 0.004618986721093411,
+    "g_IT": 0.03723239367847854,
+    "g_WORLD": 0.06232919692273515
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 1480.5355465610646,
+    "kwh": 0.0015035775519774662,
+    "g_SE": 0.05248989233953334,
+    "g_IT": 0.423106723126459,
+    "g_WORLD": 0.7083053131855448
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 2573.0468082273933,
+    "kwh": 0.0026130918842335337,
+    "g_SE": 0.09122303767859265,
+    "g_IT": 0.7353240562233163,
+    "g_WORLD": 1.230975324824733
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 2097.9479940865594,
+    "kwh": 0.002130598969036371,
+    "g_SE": 0.07437921000905971,
+    "g_IT": 0.5995505498868348,
+    "g_WORLD": 1.0036825623336536
+   }
+  },
+  {
+   "strato": "Tier 1b (24/11)",
+   "core_s": 26.738816644993495,
+   "wall_s": 7.0,
+   "engine_core_s": 17.5462,
+   "metodo": "wall 7 s x utilizzo 3.82 del Tier 0 del 19/11 (IPOTESI: nessun GNU time nel rerun)",
+   "misurato": false,
+   "livello": "24 nov (6 pct, rerun)",
+   "motore_quota": 0.6562070503327716,
+   "base": {
+    "core_s": 26.738816644993495,
+    "kwh": 2.7154960627077008e-05,
+    "g_SE": 0.0009479796754912583,
+    "g_IT": 0.0076414059204594695,
+    "g_WORLD": 0.012792158852203436
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 26.738816644993495,
+    "kwh": 5.448111454269614e-05,
+    "g_SE": 0.001901935708685522,
+    "g_IT": 0.015330985632314692,
+    "g_WORLD": 0.025664963438773294
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 577.6241501238928,
+    "kwh": 0.0005866138828099565,
+    "g_SE": 0.020478690648895577,
+    "g_IT": 0.16507314662272174,
+    "g_WORLD": 0.2763420679141143
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 1002.7789270927544,
+    "kwh": 0.0010183854672553292,
+    "g_SE": 0.03555183666188354,
+    "g_IT": 0.2865736704856496,
+    "g_WORLD": 0.47974102591464046
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 817.8924756193524,
+    "kwh": 0.0008306215741519949,
+    "g_SE": 0.028996999153646136,
+    "g_IT": 0.23373691096637134,
+    "g_WORLD": 0.3912892111515217
+   }
+  },
+  {
+   "strato": "Tier 1b' (40 istanze, 1440 run) (24/11)",
+   "core_s": 133.69408322496747,
+   "wall_s": 35.0,
+   "engine_core_s": 91.5553,
+   "metodo": "wall 35 s x utilizzo 3.82 del Tier 0 del 19/11 (IPOTESI: nessun GNU time nel rerun)",
+   "misurato": false,
+   "livello": "24 nov (6 pct, rerun)",
+   "motore_quota": 0.6848119063424789,
+   "base": {
+    "core_s": 133.69408322496747,
+    "kwh": 0.00013577480313538504,
+    "g_SE": 0.004739898377456291,
+    "g_IT": 0.03820702960229735,
+    "g_WORLD": 0.06396079426101718
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 133.69408322496747,
+    "kwh": 0.0002724055727134807,
+    "g_SE": 0.009509678543427609,
+    "g_IT": 0.07665492816157346,
+    "g_WORLD": 0.12832481719386649
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 3008.1895279514997,
+    "kwh": 0.0030550068566928615,
+    "g_SE": 0.10665028936714778,
+    "g_IT": 0.8596789294733711,
+    "g_WORLD": 1.4391526300508732
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 5226.6284578518325,
+    "kwh": 0.005307971997029312,
+    "g_SE": 0.18530130241629328,
+    "g_IT": 1.4936633199640483,
+    "g_WORLD": 2.500479448360568
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 4261.899084507019,
+    "kwh": 0.0043282282597959685,
+    "g_SE": 0.15109844854947724,
+    "g_IT": 1.2179634323065855,
+    "g_WORLD": 2.0389417686246847
+   }
+  },
+  {
+   "strato": "Tier 2 (24/11)",
+   "core_s": 99.31560468140441,
+   "wall_s": 26.0,
+   "engine_core_s": 63.3914,
+   "metodo": "wall 26 s x utilizzo 3.82 del Tier 0 del 19/11 (IPOTESI: nessun GNU time nel rerun)",
+   "misurato": false,
+   "livello": "24 nov (6 pct, rerun)",
+   "motore_quota": 0.6382823746918115,
+   "base": {
+    "core_s": 99.31560468140441,
+    "kwh": 0.00010086128232914316,
+    "g_SE": 0.0035210673661103874,
+    "g_IT": 0.028382364847420884,
+    "g_WORLD": 0.04751373287961276
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 99.31560468140441,
+    "kwh": 0.00020235842544429994,
+    "g_SE": 0.00706433263226051,
+    "g_IT": 0.056943660920026,
+    "g_WORLD": 0.09532700705830081
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 2089.569478950152,
+    "kwh": 0.0021220900566314873,
+    "g_SE": 0.07408216387700521,
+    "g_IT": 0.5971561419361004,
+    "g_WORLD": 0.999674183877961
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 3625.580497218717,
+    "kwh": 0.0036820064612211076,
+    "g_SE": 0.12853884556122885,
+    "g_IT": 1.0361166181876196,
+    "g_WORLD": 1.7345196037520394
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 2957.617576476276,
+    "kwh": 0.003003647839224851,
+    "g_SE": 0.10485734606733954,
+    "g_IT": 0.845226501957873,
+    "g_WORLD": 1.4149584241020428
+   }
+  },
+  {
+   "strato": "Tier 3 (24/11)",
+   "core_s": 190.99154746423926,
+   "wall_s": 50.0,
+   "engine_core_s": 155.2055,
+   "metodo": "wall 50 s x utilizzo 3.82 del Tier 0 del 19/11 (IPOTESI: nessun GNU time nel rerun)",
+   "misurato": false,
+   "livello": "24 nov (6 pct, rerun)",
+   "motore_quota": 0.8126302030672863,
+   "base": {
+    "core_s": 190.99154746423926,
+    "kwh": 0.00019396400447912148,
+    "g_SE": 0.00677128339636613,
+    "g_IT": 0.05458147086042478,
+    "g_WORLD": 0.09137256323002454
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 190.99154746423926,
+    "kwh": 0.0003891508181621153,
+    "g_SE": 0.013585255062039444,
+    "g_IT": 0.10950704023081924,
+    "g_WORLD": 0.18332116741980928
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 5063.866222622354,
+    "kwh": 0.005142676645783502,
+    "g_SE": 0.17953084170430203,
+    "g_IT": 1.4471492081234774,
+    "g_WORLD": 2.422612114295692
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 8824.587047464236,
+    "kwh": 0.00896192666286049,
+    "g_SE": 0.3128608598004597,
+    "g_IT": 2.5218861629289417,
+    "g_WORLD": 4.22178441234032
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 7189.167746182188,
+    "kwh": 0.007301054855229805,
+    "g_SE": 0.2548798249960725,
+    "g_IT": 2.054516836261667,
+    "g_WORLD": 3.439380921201656
+   }
+  },
+  {
+   "strato": "estrazioni e valutazioni (data_log, *_eval, report_values, report_extra, figura)",
+   "core_s": 27.0,
+   "wall_s": 27.0,
+   "engine_core_s": 0.0,
+   "metodo": "somma wall 27 s di 11 passi (timings.txt, report_extra e figura contati due volte) x 1 core (IPOTESI 1 core)",
+   "misurato": false,
+   "livello": "24 nov (6 pct, rerun)",
+   "motore_quota": 0.0,
+   "base": {
+    "core_s": 27.0,
+    "kwh": 3.072e-05,
+    "g_SE": 0.0010724352,
+    "g_IT": 0.008644607999999998,
+    "g_WORLD": 0.014471577599999999
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 27.0,
+    "kwh": 6.73875e-05,
+    "g_SE": 0.002352497625,
+    "g_IT": 0.0189628425,
+    "g_WORLD": 0.031744903500000005
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 27.0,
+    "kwh": 3.072e-05,
+    "g_SE": 0.0010724352,
+    "g_IT": 0.008644607999999998,
+    "g_WORLD": 0.014471577599999999
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 27.0,
+    "kwh": 3.072e-05,
+    "g_SE": 0.0010724352,
+    "g_IT": 0.008644607999999998,
+    "g_WORLD": 0.014471577599999999
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 27.0,
+    "kwh": 3.072e-05,
+    "g_SE": 0.0010724352,
+    "g_IT": 0.008644607999999998,
+    "g_WORLD": 0.014471577599999999
+   }
+  },
+  {
+   "strato": "test pytest 24/11 (165 test x2 + 4 file)",
+   "core_s": 671.24,
+   "wall_s": 167.81,
+   "engine_core_s": 0.0,
+   "metodo": "wall 168 s (log pytest) x 4 processi (IPOTESI, come la riga del 19/11)",
+   "misurato": false,
+   "livello": "24 nov (6 pct, rerun)",
+   "motore_quota": 0.0,
+   "base": {
+    "core_s": 671.24,
+    "kwh": 0.0006803763222222222,
+    "g_SE": 0.023751937408777776,
+    "g_IT": 0.19145789707333333,
+    "g_WORLD": 0.32051167787244444
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 671.24,
+    "kwh": 0.0013627570416666665,
+    "g_SE": 0.04757384832458332,
+    "g_IT": 0.3834798315249999,
+    "g_WORLD": 0.6419675871883332
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 671.24,
+    "kwh": 0.0006803763222222222,
+    "g_SE": 0.023751937408777776,
+    "g_IT": 0.19145789707333333,
+    "g_WORLD": 0.32051167787244444
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 671.24,
+    "kwh": 0.0006803763222222222,
+    "g_SE": 0.023751937408777776,
+    "g_IT": 0.19145789707333333,
+    "g_WORLD": 0.32051167787244444
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 671.24,
+    "kwh": 0.0006803763222222222,
+    "g_SE": 0.023751937408777776,
+    "g_IT": 0.19145789707333333,
+    "g_WORLD": 0.32051167787244444
+   }
+  },
+  {
+   "strato": "test di sensibilita' FIFO (fifo_test, 3 varianti, alpha vecchio)",
+   "core_s": 257.28999491948605,
+   "wall_s": 67.3563826084137,
+   "engine_core_s": 0.0,
+   "metodo": "runtime_s di result.json (67 s) x utilizzo 3.82 del Tier 0 del 19/11 (IPOTESI: nessun GNU time nel rerun)",
+   "misurato": false,
+   "livello": "24 nov (6 pct, rerun)",
+   "motore_quota": 0.0,
+   "base": {
+    "core_s": 257.28999491948605,
+    "kwh": 0.00026129427395911545,
+    "g_SE": 0.00912178310391272,
+    "g_IT": 0.07352820869209509,
+    "g_WORLD": 0.1230905065766601
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 257.28999491948605,
+    "kwh": 0.0005242358280100932,
+    "g_SE": 0.01830107275583235,
+    "g_IT": 0.1475199620020402,
+    "g_WORLD": 0.24695701385899468
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 257.28999491948605,
+    "kwh": 0.00026129427395911545,
+    "g_SE": 0.00912178310391272,
+    "g_IT": 0.07352820869209509,
+    "g_WORLD": 0.1230905065766601
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 257.28999491948605,
+    "kwh": 0.00026129427395911545,
+    "g_SE": 0.00912178310391272,
+    "g_IT": 0.07352820869209509,
+    "g_WORLD": 0.1230905065766601
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 257.28999491948605,
+    "kwh": 0.00026129427395911545,
+    "g_SE": 0.00912178310391272,
+    "g_IT": 0.07352820869209509,
+    "g_WORLD": 0.1230905065766601
+   }
+  },
+  {
+   "strato": "Tier 1b' 21/11 (modello 7 pct; omesso il 19/11)",
+   "core_s": 255.9286736020806,
+   "wall_s": 67.0,
+   "engine_core_s": 182.91289999999998,
+   "metodo": "wall 67 s (DECISIONS 44) x utilizzo 3.82 del Tier 0 del 19/11 (IPOTESI: nessun GNU time nel rerun)",
+   "misurato": false,
+   "livello": "19-21 nov (7 pct)",
+   "motore_quota": 0.7147026451768121,
+   "base": {
+    "core_s": 255.9286736020806,
+    "kwh": 0.0002599117660020228,
+    "g_SE": 0.009073519751130615,
+    "g_IT": 0.0731391709529692,
+    "g_WORLD": 0.1224392347282329
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 255.9286736020806,
+    "kwh": 0.0005214620963372345,
+    "g_SE": 0.018204241783132857,
+    "g_IT": 0.14673943390929778,
+    "g_WORLD": 0.24565036434254442
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 5998.712519340335,
+    "kwh": 0.006092072227375131,
+    "g_SE": 0.2126742414576658,
+    "g_IT": 1.7143091247833617,
+    "g_WORLD": 2.8698533848718766
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 10430.799991512526,
+    "kwh": 0.010593137566223314,
+    "g_SE": 0.36980643243685585,
+    "g_IT": 2.98090891113524,
+    "g_WORLD": 4.990215244696478
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 8503.42443385849,
+    "kwh": 0.008635765702069201,
+    "g_SE": 0.30147458065923577,
+    "g_IT": 2.430104468562273,
+    "g_WORLD": 4.06813650693076
+   }
+  },
+  {
+   "strato": "fifo_test a alpha nuovo (4 varianti, 25/11)",
+   "core_s": 405.3,
+   "wall_s": 111.27,
+   "engine_core_s": 0.0,
+   "metodo": "user+sys (GNU time, out/fifo_test_alpha_new/*.time)",
+   "misurato": true,
+   "livello": "25 nov (verifiche)",
+   "motore_quota": 0.0,
+   "base": {
+    "core_s": 405.3,
+    "kwh": 0.00041246303333333334,
+    "g_SE": 0.014399084493666666,
+    "g_IT": 0.11606709757999999,
+    "g_WORLD": 0.19430308574266666
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 405.3,
+    "kwh": 0.000829017625,
+    "g_SE": 0.02894100528875,
+    "g_IT": 0.233285559675,
+    "g_WORLD": 0.390533622785
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 405.3,
+    "kwh": 0.00041246303333333334,
+    "g_SE": 0.014399084493666666,
+    "g_IT": 0.11606709757999999,
+    "g_WORLD": 0.19430308574266666
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 405.3,
+    "kwh": 0.00041246303333333334,
+    "g_SE": 0.014399084493666666,
+    "g_IT": 0.11606709757999999,
+    "g_WORLD": 0.19430308574266666
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 405.3,
+    "kwh": 0.00041246303333333334,
+    "g_SE": 0.014399084493666666,
+    "g_IT": 0.11606709757999999,
+    "g_WORLD": 0.19430308574266666
+   }
+  },
+  {
+   "strato": "riesecuzione fuzz + pytest completo x2 (25/11)",
+   "core_s": 481.136,
+   "wall_s": 181.639,
+   "engine_core_s": 0.0,
+   "metodo": "IPOTESI: stessi user+sys misurati il 19/11 (rr_fuzz.time, all_tests.time); pytest 2 volte (una per la correzione di test_tier1c)",
+   "misurato": false,
+   "livello": "25 nov (verifiche)",
+   "motore_quota": 0.0,
+   "base": {
+    "core_s": 481.136,
+    "kwh": 0.0004978424566666667,
+    "g_SE": 0.017379680162233332,
+    "g_IT": 0.14009286730599999,
+    "g_WORLD": 0.23452362448653333
+   },
+   "alto (cTDP 54 W, RAM 6 GB)": {
+    "core_s": 481.136,
+    "kwh": 0.0010148975458333335,
+    "g_SE": 0.03543007332504167,
+    "g_IT": 0.2855921693975,
+    "g_WORLD": 0.4780979358911667
+   },
+   "motore Python (rapporto misurato)": {
+    "core_s": 481.136,
+    "kwh": 0.0004978424566666667,
+    "g_SE": 0.017379680162233332,
+    "g_IT": 0.14009286730599999,
+    "g_WORLD": 0.23452362448653333
+   },
+   "motore Python (Pereira energia)": {
+    "core_s": 481.136,
+    "kwh": 0.0004978424566666667,
+    "g_SE": 0.017379680162233332,
+    "g_IT": 0.14009286730599999,
+    "g_WORLD": 0.23452362448653333
+   },
+   "motore Python (Pereira tempo)": {
+    "core_s": 481.136,
+    "kwh": 0.0004978424566666667,
+    "g_SE": 0.017379680162233332,
+    "g_IT": 0.14009286730599999,
+    "g_WORLD": 0.23452362448653333
+   }
+  }
+ ],
+ "totali": {
+  "base": {
+   "core_ore": 1.991400107315809,
+   "kWh": 0.0073827476522816135,
+   "g_Svezia": 0.2577317205411511,
+   "g_Italia": 2.077505189352046,
+   "g_Mondo": 3.4778647640368225
+  },
+  "alto (cTDP 54 W, RAM 6 GB)": {
+   "core_ore": 1.991400107315809,
+   "kWh": 0.014990128011917766,
+   "g_Svezia": 0.5233053688960492,
+   "g_Italia": 4.218222022553659,
+   "g_Mondo": 7.061549503854221
+  },
+  "motore Python (rapporto misurato)": {
+   "core_ore": 23.306147693612317,
+   "kWh": 0.08531005838557924,
+   "g_Svezia": 2.978174138240571,
+   "g_Italia": 24.006250429701996,
+   "g_Mondo": 40.18786230427867
+  },
+  "motore Python (Pereira energia)": {
+   "core_ore": 39.75615317655295,
+   "kWh": 0.14545173651916016,
+   "g_Svezia": 5.077720121883881,
+   "g_Italia": 40.930118656491665,
+   "g_Mondo": 68.51940403944596
+  },
+  "motore Python (Pereira tempo)": {
+   "core_ore": 32.60256275439558,
+   "kWh": 0.11929801072769937,
+   "g_Svezia": 4.164693554503985,
+   "g_Italia": 33.5704602187746,
+   "g_Mondo": 56.198906893604615
+  },
+  "quota_misurata_core_s": 0.2931149619417483,
+  "quota_motore_core_s": 0.34091297695266504
+ },
+ "totali_per_livello": {
+  "19-21 nov (7 pct)": {
+   "core_ore": 1.1818492114578816,
+   "kWh": 0.004397989258991476,
+   "g_Svezia": 0.15353380503139244,
+   "g_Italia": 1.2375941774802013,
+   "kWh_base": 0.004397989258991476,
+   "kWh_alto (cTDP 54 W, RAM 6 GB)": 0.008958170998174034,
+   "kWh_motore Python (rapporto misurato)": 0.06061467678795679,
+   "kWh_motore Python (Pereira energia)": 0.10400082594783616,
+   "kWh_motore Python (Pereira tempo)": 0.08513355314319987
+  },
+  "24 nov (6 pct, rerun)": {
+   "core_ore": 0.5633186736357045,
+   "kWh": 0.0020744529032901368,
+   "g_Svezia": 0.07241915085385867,
+   "g_Italia": 0.5837510469858445,
+   "kWh_base": 0.0020744529032901368,
+   "kWh_alto (cTDP 54 W, RAM 6 GB)": 0.004188041842910397,
+   "kWh_motore Python (rapporto misurato)": 0.02378507610762246,
+   "kWh_motore Python (Pereira energia)": 0.04054060508132394,
+   "kWh_motore Python (Pereira tempo)": 0.0332541520944995
+  },
+  "25 nov (verifiche)": {
+   "core_ore": 0.24623222222222224,
+   "kWh": 0.00091030549,
+   "g_Svezia": 0.031778764655899995,
+   "g_Italia": 0.256159964886,
+   "kWh_base": 0.00091030549,
+   "kWh_alto (cTDP 54 W, RAM 6 GB)": 0.0018439151708333334,
+   "kWh_motore Python (rapporto misurato)": 0.00091030549,
+   "kWh_motore Python (Pereira energia)": 0.00091030549,
+   "kWh_motore Python (Pereira tempo)": 0.00091030549
+  }
+ },
+ "nota": "Livello 19-21 nov = lavoro realmente speso con il modello a 7 percentili (righe congelate da out/archive_7pct/energy/energy_estimate.json, piu' Tier 1b' del 21/11 omesso allora). Livello 24 nov = rerun completo con il modello paper-faithful (tempi da out/rerun_p6/timings.txt). Livello 25 nov = verifiche e sensibilita' a alpha nuovo. Il totale somma tutti i livelli."
+}

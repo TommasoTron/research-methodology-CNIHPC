@@ -1,0 +1,63 @@
+main n_inst 100 keys dropped 0 share<=2 0.002773600134975601 regr {'AF': 0.0, 'AS': 0.0} {'published': 0.246, 'got': 0.246, 'ok': True}
+  AF additivity 7.771561172376096e-16 {'learned_vs_true_mean': 'mixed', 'within_function_variability': 'carries'}
+    total_SEPT_vs_FIFO                     Dbar +0.2456 CI [+0.204,+0.288] +88/-12
+    ordering                               Dbar +0.0103 CI [-0.044,+0.063] +59/-41
+    learned_vs_true_mean                   Dbar -0.0159 CI [-0.030,-0.004] +51/-49
+    within_function_variability            Dbar +0.2512 CI [+0.223,+0.279] +94/-6
+    total_SEPT_vs_SPT                      Dbar +0.2353 CI [+0.204,+0.266] +92/-8
+    SEPTM_vs_FIFO                          Dbar +0.2614 CI [+0.215,+0.309] +85/-15
+    learned_vs_true_mean_SEPTME            Dbar -0.0169 CI [-0.030,-0.005] +48/-52
+    within_function_variability_SEPTME     Dbar +0.2522 CI [+0.223,+0.280] +93/-7
+    SEPTME_vs_FIFO                         Dbar +0.2624 CI [+0.217,+0.309] +88/-12
+  AS additivity 1.5543122344752192e-15 {'learned_vs_true_mean': 'mixed', 'within_function_variability': 'carries'}
+    total_SEPT_vs_FIFO                     Dbar +0.7294 CI [+0.649,+0.815] +98/-2
+    ordering                               Dbar -0.3671 CI [-0.456,-0.278] +24/-76
+    learned_vs_true_mean                   Dbar -0.0222 CI [-0.050,+0.002] +49/-51
+    within_function_variability            Dbar +1.1188 CI [+1.030,+1.208] +99/-1
+    total_SEPT_vs_SPT                      Dbar +1.0965 CI [+1.006,+1.187] +99/-1
+    SEPTM_vs_FIFO                          Dbar +0.7517 CI [+0.667,+0.841] +98/-2
+    learned_vs_true_mean_SEPTME            Dbar -0.0272 CI [-0.054,-0.004] +43/-57
+    within_function_variability_SEPTME     Dbar +1.1237 CI [+1.036,+1.213] +99/-1
+    SEPTME_vs_FIFO                         Dbar +0.7566 CI [+0.673,+0.845] +97/-3
+mf07 n_inst 100 keys dropped 0 share<=2 0.0036053860058674917 regr {'AF': 0.0, 'AS': 0.0} {'published': -0.357, 'got': -0.357, 'ok': True}
+  AF additivity 5.551115123125783e-16 {'learned_vs_true_mean': 'mixed', 'within_function_variability': 'carries'}
+    total_SEPT_vs_FIFO                     Dbar -0.3569 CI [-0.420,-0.289] +12/-88
+    ordering                               Dbar -0.6815 CI [-0.756,-0.602] +5/-95
+    learned_vs_true_mean                   Dbar +0.0189 CI [+0.014,+0.023] +85/-15
+    within_function_variability            Dbar +0.3057 CI [+0.281,+0.330] +99/-1
+    total_SEPT_vs_SPT                      Dbar +0.3246 CI [+0.299,+0.349] +99/-1
+    SEPTM_vs_FIFO                          Dbar -0.3758 CI [-0.441,-0.306] +13/-87
+    learned_vs_true_mean_SEPTME            Dbar +0.0209 CI [+0.016,+0.025] +86/-14
+    within_function_variability_SEPTME     Dbar +0.3037 CI [+0.279,+0.328] +99/-1
+    SEPTME_vs_FIFO                         Dbar -0.3778 CI [-0.444,-0.307] +13/-87
+  AS additivity 1.3322676295501878e-15 {'learned_vs_true_mean': 'mixed', 'within_function_variability': 'carries'}
+    total_SEPT_vs_FIFO                     Dbar -0.0407 CI [-0.173,+0.101] +49/-51
+    ordering                               Dbar -1.3995 CI [-1.570,-1.221] +6/-94
+    learned_vs_true_mean                   Dbar +0.0212 CI [-0.001,+0.040] +68/-32
+    within_function_variability            Dbar +1.3376 CI [+1.238,+1.438] +99/-1
+    total_SEPT_vs_SPT                      Dbar +1.3588 CI [+1.255,+1.462] +99/-1
+    SEPTM_vs_FIFO                          Dbar -0.0620 CI [-0.200,+0.086] +45/-55
+    learned_vs_true_mean_SEPTME            Dbar +0.0150 CI [-0.008,+0.036] +66/-34
+    within_function_variability_SEPTME     Dbar +1.3438 CI [+1.243,+1.445] +99/-1
+    SEPTME_vs_FIFO                         Dbar -0.0558 CI [-0.195,+0.094] +46/-54
+m10 n_inst 100 keys dropped 0 share<=2 0.003510138047552998 regr {'AF': 0.0, 'AS': 0.0} {'published': 0.269, 'got': 0.269, 'ok': True}
+  AF additivity 9.992007221626409e-16 {'learned_vs_true_mean': 'mixed', 'within_function_variability': 'carries'}
+    total_SEPT_vs_FIFO                     Dbar +0.2691 CI [+0.235,+0.304] +99/-1
+    ordering                               Dbar +0.1323 CI [+0.092,+0.172] +75/-25
+    learned_vs_true_mean                   Dbar -0.0284 CI [-0.044,-0.014] +38/-62
+    within_function_variability            Dbar +0.1652 CI [+0.141,+0.189] +87/-13
+    total_SEPT_vs_SPT                      Dbar +0.1368 CI [+0.109,+0.165] +85/-15
+    SEPTM_vs_FIFO                          Dbar +0.2976 CI [+0.261,+0.334] +99/-1
+    learned_vs_true_mean_SEPTME            Dbar -0.0285 CI [-0.045,-0.013] +41/-59
+    within_function_variability_SEPTME     Dbar +0.1652 CI [+0.141,+0.189] +88/-12
+    SEPTME_vs_FIFO                         Dbar +0.2976 CI [+0.260,+0.336] +98/-2
+  AS additivity 1.7763568394002505e-15 {'learned_vs_true_mean': 'mixed', 'within_function_variability': 'carries'}
+    total_SEPT_vs_FIFO                     Dbar +0.5329 CI [+0.461,+0.609] +95/-5
+    ordering                               Dbar -0.1566 CI [-0.233,-0.079] +28/-72
+    learned_vs_true_mean                   Dbar -0.0168 CI [-0.043,+0.008] +50/-50
+    within_function_variability            Dbar +0.7062 CI [+0.637,+0.778] +99/-1
+    total_SEPT_vs_SPT                      Dbar +0.6894 CI [+0.617,+0.762] +96/-4
+    SEPTM_vs_FIFO                          Dbar +0.5496 CI [+0.476,+0.625] +96/-4
+    learned_vs_true_mean_SEPTME            Dbar -0.0071 CI [-0.033,+0.017] +54/-46
+    within_function_variability_SEPTME     Dbar +0.6965 CI [+0.627,+0.768] +99/-1
+    SEPTME_vs_FIFO                         Dbar +0.5399 CI [+0.464,+0.618] +95/-5
